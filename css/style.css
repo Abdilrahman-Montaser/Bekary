@@ -1,0 +1,162 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.container {
+  width: 90%;
+  margin: 0 auto;
+}
+
+.home {
+  height: 100vh;
+  background-image: url('../imgs/IMG-20251012-WA0010.jpg');
+  overflow: auto;
+}
+
+.nav {
+  background-color: rgba(0, 0, 0, 0.7);
+  position: fixed;
+  width: 100%;
+}
+.nav .content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.nav .logo img {
+  width: 75%;
+}
+.nav .links ul {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.nav .links ul li {
+  list-style: none;
+  padding: 20px 10px;
+}
+.nav .links ul li a {
+  text-decoration: none;
+  color: white;
+}
+.nav .links ul li a:hover {
+  color: #adadad;
+}
+
+.home {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+.home .content {
+  color: #adadad;
+  /* color: white; */
+}
+.home .content span {
+  font-size: 20px;
+}
+.home .content h1 {
+  font-size: 60px;
+}
+.home .content p {
+  font-size: 20px;
+}
+.home .content button {
+  background-color: transparent;
+  border: none;
+}
+.home .content button {
+  text-decoration: none;
+  color: white;
+  padding: 20px 15px;
+  margin-top: 8px;
+  display: inline-block;
+  font-size: 16px;
+  border-radius: 8px;
+  margin: 10px 5px;
+  transition: .3s;
+  cursor: pointer;
+}
+.home .content button.btn1 {
+  background-color: #976d37;
+  border: solid 2px transparent;
+}
+.home .content button.btn1:hover {
+  background-color: transparent;
+  border-color: white;
+}
+.home .content button.btn2 {
+  border: solid 2px white;
+}
+.home .content button.btn2:hover {
+  background-color: #976d37;
+  border: solid 2px transparent;
+}
+.home .content button.btn1:hover + button.btn2 {
+  background-color: #976d37;
+  border: solid 2px transparent;
+}
+.home .content button.btn2:hover + button.btn1 {
+  background-color: transparent;
+  border-color: white;
+}
+
+.about {
+  padding: 50px 0;
+}
+.about .content {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between
+}
+.about .content .sec-content {
+  width: 45%
+}
+.about .content .content-right-one,
+.about .content .content-left-two{
+  align-self: center;
+}
+.about h2 {
+  font-size: 35px;
+  text-align: center;
+}
+.about p {
+  margin: 15px 0;
+  line-height: 1.8;
+}
+.about ul {
+  margin: 50px 0 0 20px;
+}
+.about ul li {
+  padding-left: 35px;
+  margin: 20px 0;
+}
+
+.our-offers {
+  background-color: #eee;
+  padding: 20px 0;
+}
+.our-offers .content {
+  text-align: center;
+}
+.our-offers .content h2 {
+  font-size: 35px;
+}
+.our-offers .content p {
+  margin: 15px 0;
+}
+.our-offers .content .carts {
+  display: flex;
+  gap: 22px;
+  margin-top: 25px;
+}
+.our-offers .content .carts .cart .image img {
+  width: 100%;
+}
